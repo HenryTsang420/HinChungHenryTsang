@@ -8,7 +8,7 @@ The focus of my current research is about cluster algebras using combinatorial t
 
 [CV](cv.pdf)
 
-[Papers](papers.pdf)
+[Papers](papers.md)
 
 # External link
 
